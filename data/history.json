@@ -679,6 +679,13 @@
     "cur": "USD",
     "air": "American",
     "stops": 1
+   },
+   {
+    "t": "2026-11-30T18:28:30.284Z",
+    "p": 984,
+    "cur": "USD",
+    "air": "United Airlines",
+    "stops": 1
    }
   ]
  },
