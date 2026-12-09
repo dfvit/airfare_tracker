@@ -756,6 +756,13 @@
     "cur": "USD",
     "air": "Alaska Airlines",
     "stops": 1
+   },
+   {
+    "t": "2026-12-09T03:18:02.119Z",
+    "p": 995,
+    "cur": "USD",
+    "air": "Alaska Airlines",
+    "stops": 1
    }
   ]
  },
