@@ -770,6 +770,13 @@
     "cur": "USD",
     "air": "United Airlines",
     "stops": 1
+   },
+   {
+    "t": "2026-12-10T22:00:18.178Z",
+    "p": 1002,
+    "cur": "USD",
+    "air": "Aeromexico",
+    "stops": 1
    }
   ]
  },
