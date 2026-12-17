@@ -833,6 +833,13 @@
     "cur": "USD",
     "air": "Aeromexico",
     "stops": 1
+   },
+   {
+    "t": "2026-12-17T21:48:56.188Z",
+    "p": 995,
+    "cur": "USD",
+    "air": "Alaska Airlines",
+    "stops": 1
    }
   ]
  },
