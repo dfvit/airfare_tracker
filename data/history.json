@@ -896,6 +896,13 @@
     "cur": "USD",
     "air": "AeroMexico",
     "stops": 1
+   },
+   {
+    "t": "2026-12-22T13:33:14.970Z",
+    "p": 1032,
+    "cur": "USD",
+    "air": "AeroMexico",
+    "stops": 1
    }
   ]
  },
