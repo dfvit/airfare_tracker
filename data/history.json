@@ -917,6 +917,13 @@
     "cur": "USD",
     "air": "Multiple airlines",
     "stops": 1
+   },
+   {
+    "t": "2026-12-23T22:36:51.132Z",
+    "p": 995,
+    "cur": "USD",
+    "air": "Multiple airlines",
+    "stops": 1
    }
   ]
  },
