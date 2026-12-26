@@ -959,10 +959,21 @@
     "cur": "USD",
     "air": "LATAM Chile",
     "stops": 1
+   },
+   {
+    "t": "2026-12-26T21:26:02.309Z",
+    "p": 995,
+    "cur": "USD",
+    "air": "Multiple airlines",
+    "stops": 1
    }
   ]
  },
  "alerts": [
+  {
+   "t": "2026-12-26T21:26:02.323Z",
+   "msg": "SEA → UIO dropped to $995 (was $1,079)."
+  },
   {
    "t": "2026-11-12T23:14:55.814Z",
    "msg": "SEA → UIO dropped to $991 (was $1,068)."
