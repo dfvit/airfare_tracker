@@ -1029,6 +1029,13 @@
     "cur": "USD",
     "air": "LATAM Chile",
     "stops": 1
+   },
+   {
+    "t": "2026-12-31T23:11:46.694Z",
+    "p": 1079,
+    "cur": "USD",
+    "air": "LATAM Chile",
+    "stops": 1
    }
   ]
  },
