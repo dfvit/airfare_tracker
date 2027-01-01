@@ -1043,6 +1043,13 @@
     "cur": "USD",
     "air": "Multiple airlines",
     "stops": 1
+   },
+   {
+    "t": "2027-01-01T23:17:00.011Z",
+    "p": 996,
+    "cur": "USD",
+    "air": "Multiple airlines",
+    "stops": 1
    }
   ]
  },
